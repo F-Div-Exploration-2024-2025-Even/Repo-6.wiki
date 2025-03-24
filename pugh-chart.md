@@ -3,6 +3,6 @@
 ![image](https://github.com/user-attachments/assets/c404fccf-6999-4901-80ff-e27ea378e7e3)
 ## Design 3 (Scotch Yoke Mechanism)
 
-Pros: Good safety, commonly available parts, cost-effective, accurate folding.
+Advantage: Good safety, commonly available parts, cost-effective, accurate folding.
 
 Cons: Less scalable, moderate modularity, and requires more maintenance
