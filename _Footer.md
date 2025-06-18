@@ -1,0 +1,1 @@
+# According to torque of motor of 6.29 kg-cm, we use the motor size of 30 RPM.
