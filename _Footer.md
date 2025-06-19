@@ -1,15 +1,9 @@
-<html>
-<body>
-<!--StartFragment-->
-Consumables | Thickness (m) | Volume (m^3) | Weight (kg) | Qty | Total | Unit Embodied energy | Total Embodied energy (MJ)
--- | -- | -- | -- | -- | -- | -- | --
-
-Acrylic sheet | 0.004 | 0.00076643 | 0.9120517 | 10 | 0.00076643 | 0.9120517 | - | 117 | 106.7100489
-Foam sheet | 0.01 | 0.001962532 | 0.981266 | 3 | 0.001962532 | 0.981266 | - | 85 | 83.40761
-Aluminium Rod (Solid+Hollow) | 0.01 | 0.000268922 | 0.7260894 | 11 | 0.000268922 | 0.7260894 | 542700 | 201 | 145.9439694
-Nuts and Bolts | 0.004 | 0.00037704 | 0.002 | 30 | 0.0113112 | 0.06 | - | 153 | 9.18
-L-clamp | 0.001 | 0.0000066 | 0.005 | 11 | 0.0000066 | 0.055 | - | 153 | 8.415
-
-<!--EndFragment-->
-</body>
-</html>
+| Consumables        | Dimensions (m)                           | Qty | Total Volume (m³) | Weight (kg) | MJ/kg | Total EE (MJ) |
+|--------------------|-------------------------------------------|-----|-------------------|-------------|--------|----------------|
+| Acrylic Sheet       | 0.30 × 0.30 × 0.01                        | 2   | 0.0009 × 2 = 0.0018| 2.16        | 117    | 252.72         |
+| Foam Sheet          | 0.30 × 0.01 × 0.00558                     | 2   | 0.0018 × 2 = 0.0036| 0.1116      | 85     | 9.486          |
+| Aluminium Hollow Rod| approx. 0.5 kg                            | 2   | --                | 1.0         | 191    | 191            |
+| Nylon Rod           | approx. 0.5 kg                            | 1   | --                | 0.5         | 148    | 74             |
+| L-Clamp             | approx. 0.5 kg                            | 1   | --                | 0.5         | 153    | 76.5           |
+| Nut & Bolt          | approx. 0.5 kg                            | 1   | --                | 0.5         | 153    | 76.5           |
+| **Total**           |                                           |     |                   |             |        | **756.706 MJ** |
