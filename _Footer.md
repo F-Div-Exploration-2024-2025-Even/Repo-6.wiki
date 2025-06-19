@@ -1,0 +1,1 @@
+The total **embodied energy** for this prototype of the **Dress Folding Machine** is 871.0258MJ
