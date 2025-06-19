@@ -17,3 +17,4 @@
 || Nut & Bolt          |  0.002 x 0.01                         | 6   | --                |6 x 0.0012 =0.0072        | 153   | 1.1           |
 || Nut & Bolt          |  0.006 x 0.1                          | 1  | --                |0.02       | 153   | 3.16           |
 | **TOTAL**|           |                                           |     |                   |             |        | **871.0258MJ** |
+The total **embodied energy** for this prototype of the **Dress Folding Machine**
